@@ -1,0 +1,314 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Just For You 💗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BACKGROUND DECORATIONS -->
+    <div class="floating-heart heart-one">♥</div>
+    <div class="floating-heart heart-two">♥</div>
+    <div class="floating-heart heart-three">♥</div>
+    <div class="floating-heart heart-four">♥</div>
+
+    <div class="sparkle sparkle-one">✦</div>
+    <div class="sparkle sparkle-two">✦</div>
+    <div class="sparkle sparkle-three">✦</div>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="bgMusic" loop>
+        <source src="sounds/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- PAGE 1 — HOME -->
+    <section id="homePage" class="page active">
+        <div class="main-container">
+
+            <img src="images/cat.png" class="main-cat" alt="Cute cat">
+
+            <p class="greeting">hello myluvluv beyaaaa</p>
+
+            <h1 class="main-title">
+                Modawat raka sakong pa surprise?
+            </h1>
+
+            <div class="main-buttons">
+                <button class="pink-button" data-action="startSurprise">
+                    YES PLEASE 💗
+                </button>
+
+                <button class="soft-button" data-action="showNoPage">
+                    NO THANKS
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PAGE 2 — NO THANKS -->
+    <section id="noPage" class="page">
+        <div class="main-container">
+
+            <img
+                src="images/angry.png"
+                class="angry-cat"
+                alt="Angry face"
+            >
+
+            <h1 class="hate-title">
+                Ohhhhnoooo beyaaa hates me 💔
+            </h1>
+
+            <button class="pink-button" data-action="goHome">
+                balik, dawata ni
+            </button>
+
+        </div>
+    </section>
+
+    <!-- PAGE 3 — FOUR CHOICES -->
+    <section id="choicesPage" class="page">
+        <div class="main-container choices-container">
+
+            <h1 class="section-title">
+                before ka mamili, please lingkod and relax
+            </h1>
+
+            <p class="section-subtitle">
+                Pag pili😁
+            </p>
+
+            <div class="choice-grid">
+
+                <button class="choice-card" data-action="openMemories">
+                    <img src="images/camera.png" alt="Camera">
+                    <span>A Memory</span>
+                </button>
+
+                <button class="choice-card" data-action="openLetter">
+                    <img src="images/letter.png" alt="Letter">
+                    <span>A Letter</span>
+                </button>
+
+                <button class="choice-card" data-action="openFuturePlans">
+                    <img src="images/ribbon.png" alt="Ribbon">
+                    <span>A Secret</span>
+                </button>
+
+                <button class="choice-card" data-action="openBouquet">
+                    <img src="images/bouquet.png" alt="Bouquet">
+                    <span>Flowers</span>
+                </button>
+
+            </div>
+
+            <button class="text-back" data-action="goHome">
+                ← Go Back
+            </button>
+
+        </div>
+    </section>
+
+    <!-- PAGE 4 — MEMORIES -->
+    <section id="memoriesPage" class="page">
+        <div class="main-container memories-container">
+
+            <h1 class="section-title">
+                Captured memories 📷
+            </h1>
+
+            <p class="section-subtitle">
+                atong memories na di mapalit ug kwarta
+            </p>
+
+            <div class="polaroid-area">
+
+                <div class="polaroid photo-one">
+                    <img src="images/pic1.jpg" alt="Memory 1">
+                    <span>tong time na ge atiman ko nimo kay gehilantan hahahahaha</span>
+                </div>
+
+                <div class="polaroid photo-two">
+                    <img src="images/pic2.jpg" alt="Memory 2">
+                    <span>Tagay2 tas ligo sa camp5 hehe sexy kayka diri</span>
+                </div>
+
+                <div class="polaroid photo-three">
+                    <img src="images/pic3.jpg" alt="Memory 3">
+                    <span>first laag nato nga layo hahahaha mao pud ni na time gesugot ko nimo hehe toledo december avenue concert tas kadlawn na uli😭</span>
+                </div>
+
+                <div class="polaroid photo-four">
+                    <img src="images/pic4.jpg" alt="Memory 4">
+                    <span>picnic2 nya clingy kayko diri hahahahaha ikaw konoy mingawon</span>
+                </div>
+
+                <div class="polaroid photo-five">
+                    <img src="images/pic5.jpg" alt="Memory 5">
+                    <span>first tan aw nato concert duha tas naa pajuy pa fireworks pag gawas😭😭</span>
+                </div>
+
+                <div class="polaroid photo-six">
+                    <img src="images/pic6.jpg" alt="Memory 6">
+                    <span>picture2 before mag photobooth sa smseaside muehehehehe</span>
+                </div>
+
+            </div>
+
+            <button class="text-back" data-action="showChoices">
+                ← Back to Gifts
+            </button>
+
+        </div>
+    </section>
+
+    <!-- PAGE 5 — LOVE LETTER -->
+    <section id="letterPage" class="page">
+        <div class="main-container letter-container">
+
+            <div class="flower-decoration">
+                🌸 🌷 🌹 🌷 🌸
+            </div>
+
+            <div class="letter-card">
+
+                <h2>beya, abe,</h2>
+
+                <p>
+                    I just wanted to say na. Swerte na kaayo ko nimo do kay bisag bati na gani kog nawng pobre pajud gena pili judko nimo kada adlaw bisan pag naa tay awayan.
+                </p>
+
+                <p>
+                    So why man mag cheat pako eh sa part palang na nakita na nimo unsa akong pagkatao pero gena pili japun ko nimo.
+                </p>
+
+                <p>
+                    Mao ng thank you jud kaayo kay ge trato judko nimog tarong, the way na ge trato ko nimo na murag ako pay mas bata, mura kog anak nimo like grabe unexpected kaayo, nimo jud nako nakita tanan and feel safe kayko nimo
+                </p>
+
+                <p>
+                    I hope na bisan pag unsa nga problema mo abot nato kay makaya jud nato atubangon duha like NEVER GIVE UP huhu even though ma down ta duha unta makaya nato ug atubang and unta ma fix ra nato cuz WITH GOD ALL THINGS ARE POSSIBLE, naa nas bracelet 
+                </p>
+
+                <p>
+                    And ayaw kalimot na kada adlaw gehigugma tikag maayo gepaningkamotan nako na dika maka feel ug lonely, kaguol, kasakit because you deserve love and you deserve so much more than you think.
+                </p>
+
+                <div class="letter-signature">
+                    With all my love,<br>
+                    — Bertooo
+                </div>
+
+            </div>
+
+            <button class="text-back" data-action="showChoices">
+                ← Back to Gifts
+            </button>
+
+        </div>
+    </section>
+
+    <!-- PAGE 6 — BOUQUET -->
+    <section id="bouquetPage" class="page">
+        <div class="main-container bouquet-container">
+
+            <h1 class="section-title">
+                The reason kung nganong inlove kayko nimo because:
+            </h1>
+
+            <div class="bouquet-area">
+
+                <div class="bouquet-message message-one">
+                    imong mata grabe ka cute while magtabi ka huhuhuhu
+                </div>
+
+                <div class="bouquet-message message-two">
+                    Imong smile pinaka favorite nako like grabe ka cuteeeee
+                </div>
+
+                <div class="bouquet-message message-three">
+                    Imong ilong super cuteee like ahhhhhhhh
+                </div>
+
+                <div class="bouquet-message message-four">
+                    pinaka cute na babae samot nag mo hilak na hahahahaha
+                </div>
+
+                <div class="bouquet-message message-five">
+                    Imong effort, imong batasan like grabe napa diay babae ning ani? not a gold digger and wa nag gukod about appearance
+                </div>
+
+                <div class="bouquet-message message-six">
+                    Ikaw na tanan daug naka wanay makapildi sos ambot nalang jud. bitaw imissyou abe permi judko mingawon nimo ay
+                </div>
+
+                <div class="bouquet-center">
+                    <img src="images/bouquet.png" alt="Pink rose bouquet">
+                </div>
+
+            </div>
+
+            <button class="text-back" data-action="showChoices">
+                ← Back to Gifts
+            </button>
+
+        </div>
+    </section>
+
+    <!-- PAGE 7 — FUTURE PLANS -->
+    <section id="futurePage" class="page">
+        <div class="main-container future-container">
+
+            <h1 class="section-title">
+                Our Future Plans 💗
+            </h1>
+
+            <p class="section-subtitle">
+                Tap each card para makita nimo kung unsay sulod🫶
+            </p>
+
+            <div class="future-cards">
+
+                <button class="future-card" data-reveal-plan="1">
+                    <div class="card-heart">♥</div>
+                    <div id="plan1" class="plan-content">
+                        One day...
+                    </div>
+                </button>
+
+                <button class="future-card" data-reveal-plan="2">
+                    <div class="card-heart">♥</div>
+                    <div id="plan2" class="plan-content">
+                        You'll see...
+                    </div>
+                </button>
+
+                <button class="future-card" data-reveal-plan="3">
+                    <div class="card-heart">♥</div>
+                    <div id="plan3" class="plan-content">
+                        Trust me...
+                    </div>
+                </button>
+
+            </div>
+
+            <button class="home-icon" data-action="showChoices" aria-label="Back to gifts">
+                🏠
+            </button>
+
+            <br>
+
+            <button class="text-back" data-action="showChoices">
+                ← Back to Gifts
+            </button>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
